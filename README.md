@@ -9,7 +9,7 @@ This project  demonstrates the development and deployment of a web application.
 Project Links
 
 - GitHub Repository: https://github.com/Rubavignesh2006/sitebook
-- Live Demo: [https://drive.google.com/file/d/1U1ExaGtWtEYyndPu90NiNVhL6GId7D8Y/view?usp=sharing]
+- Live Demo: https://drive.google.com/file/d/1d7ClCkdqZQZc1xUZygyevXJJ39KiPO2R/view?usp=sharing
 - 2-Minute Demo Video: https://drive.google.com/file/d/1U1ExaGtWtEYyndPu90NiNVhL6GId7D8Y/view?usp=sharing
 
 Project Demonstration
